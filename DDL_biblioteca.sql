@@ -1,4 +1,4 @@
-- Criar o banco de dados
+-- Criar o banco de dados
 CREATE DATABASE biblioteca;
 
 -- Escolher entre os BDs existentes qual será utilizado
